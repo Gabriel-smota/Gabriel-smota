@@ -6,11 +6,7 @@
 
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1020,50:14213D,100:0077B6&height=190&section=header&text=Gabriel%20Siqueira%20Mota&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Estudante%20de%20ADS%20%7C%20Python%20%26%20Backend&descSize=16&descAlignY=67&animation=fadeIn"
-    alt="Banner de Gabriel Siqueira Mota"
-    width="100%"
-  />
+  ![Banner de Gabriel Siqueira Mota](https://capsule-render.vercel.app/api?type=wave&color=0:0B1020,50:14213D,100:0077B6&height=190&section=header&text=Gabriel%20Siqueira%20Mota&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Estudante%20de%20ADS%20-%20Python%20e%20Backend&descSize=16&descAlignY=67&animation=fadeIn)
 
   <br/>
 
